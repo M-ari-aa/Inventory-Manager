@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inventory Manager</title>
+
+    {% load static %}
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'inventory/style.css' %}">
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="form-card">
+
+            <div class="header">
+
+                <span class="material-symbols-outlined main-icon">
+                    inventory_2
+                </span>
+
+                <h1>Inventory Manager</h1>
+
+                <p>Manage your inventory items easily.</p>
+
+            </div>
+
+            <form id="inventoryForm">
+                {% csrf_token %}
+                <div class="form-group">
+
+                    <label for="itemName">Item Name</label>
+
+                    <div class="input-wrapper">
+
+                        <span class="material-symbols-outlined input-icon">
+                            inventory
+                        </span>
+
+                        <input
+                            type="text"
+                            id="itemName"
+                            name="name"
+                            placeholder="Enter item name"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="quantity">Quantity</label>
+
+                    <div class="input-wrapper">
+
+                        <span class="material-symbols-outlined input-icon">
+                            numbers
+                        </span>
+
+                        <input
+                            type="number"
+                            id="quantity"
+                            name="quantity"
+                            placeholder="Enter quantity"
+                            min="1"
+                            step="1"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+                <button type="submit" id="submitBtn">
+
+                    <span class="material-symbols-outlined button-icon">
+                        add
+                    </span>
+
+                    Add Inventory Item
+
+                </button>
+
+                <div id="message" role="status" aria-live="polite"></div>
+
+            </form>
+
+            <div class="footer">
+                Simple Inventory Management System
+            </div>
+
+        </section>
+
+    </main>
+    <script src="{% static 'inventory/script.js' %}"></script>
+</body>
+</html>

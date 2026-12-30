@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f3f5fa;
+    min-height: 100vh;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.form-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 38px;
+    border-radius: 16px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.07);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.main-icon {
+    font-size: 48px;
+    color: #4969d8;
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    color: #202b46;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #858b9b;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 23px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #30394d;
+    margin-bottom: 10px;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid #dce1eb;
+    border-radius: 8px;
+    padding: 0 12px;
+    transition: border-color 0.2s;
+}
+
+.input-wrapper:focus-within {
+    border-color: #4969d8;
+}
+
+.input-icon {
+    color: #929bad;
+    font-size: 21px;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 14px 10px;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    background: transparent;
+}
+
+.input-wrapper input::placeholder {
+    color: #a6adba;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #4969d8;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #3552b5;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.button-icon {
+    font-size: 20px;
+}
+
+#message {
+    margin-top: 18px;
+    font-size: 13px;
+    text-align: center;
+    font-weight: 500;
+}
+
+#message.success {
+    color: #16834a;
+}
+
+#message.error {
+    color: #d73535;
+}
+
+.footer {
+    text-align: center;
+    color: #a0a5b1;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+@media (max-width: 480px) {
+
+    .form-card {
+        padding: 28px 22px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+}
